@@ -53,7 +53,8 @@
     "filter": "تصفية المشاريع",
     "categories": {
       "all": "كل المشاريع",
-      "management": "إدارة"
+      "management": "إدارة",
+      "finance": "مالية"
     }
   },
   "contact": {

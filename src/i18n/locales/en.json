@@ -53,7 +53,8 @@
     "filter": "Filter projects",
     "categories": {
       "all": "All Projects",
-      "management": "Management"
+      "management": "Management",
+      "finance": "Finance"
     }
   },
   "contact": {

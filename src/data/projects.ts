@@ -1,6 +1,7 @@
 import type { Project } from "../types";
 import kareemImage from "../assets/images/projects/kareem-ims.webp";
 import taskManagementImage from "../assets/images/projects/employee-task-management.webp";
+import expenseTrackerImage from "../assets/images/projects/expense-tracker.webp";
 
 export const projects: Project[] = [
   {
@@ -53,6 +54,32 @@ export const projects: Project[] = [
     category: "management",
     liveUrl: "https://employee-task-management-system.pages.dev/",
     repoUrl: "https://github.com/MuhammadGitAcc/Employee_Task_Management_System",
+    featured: true,
+  },
+  {
+    slug: "expense-tracker",
+    title: { en: "Expense Tracker", ar: "Expense Tracker" },
+    description: {
+      en: "A full-stack personal finance app for tracking expenses, income and transfers across several accounts and currencies. It includes budgets with alerts, recurring transactions, receipt uploads, a dashboard with charts, CSV, Excel and PDF report exports, email verification and notifications, in English and Arabic with full right-to-left support.",
+      ar: "تطبيق متكامل للمالية الشخصية لتتبّع المصروفات والدخل والتحويلات عبر عدة حسابات وعملات. يشمل ميزانيات مع تنبيهات، ومعاملات متكررة، ورفع الإيصالات، ولوحة معلومات برسوم بيانية، وتصدير التقارير إلى CSV وExcel وPDF، والتحقق من البريد الإلكتروني والإشعارات، بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.",
+    },
+    imageAlt: {
+      en: "Expense Tracker dashboard in Arabic showing balance, income, expense and savings cards, a spending-by-category chart and a daily income and expenses chart",
+      ar: "لوحة تحكم Expense Tracker تعرض بطاقات الرصيد والدخل والمصروفات والمدخرات، ومخططاً للإنفاق حسب الفئة، ومخططاً للدخل والمصروفات اليومية",
+    },
+    image: expenseTrackerImage,
+    tags: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Docker",
+    ],
+    category: "finance",
+    liveUrl: "https://pro-expense-tracker.pages.dev/",
+    repoUrl: "https://github.com/MuhammadGitAcc/Expense-Tracker",
     featured: true,
   },
 ];
