@@ -38,7 +38,7 @@ export interface Job {
   skills: string[];
 }
 
-export type ProjectCategory = "management";
+export type ProjectCategory = "management" | "finance";
 
 export interface Project {
   slug: string;
